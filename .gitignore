@@ -3,7 +3,7 @@
 build/
 !gradle/wrapper/gradle-wrapper.jar
 
-# IntelliJ IDEA
+# IDE
 .idea/
 *.iml
 out/
@@ -12,6 +12,6 @@ out/
 logs/
 *.log
 
-# Other
+# OS
 .DS_Store
 Thumbs.db

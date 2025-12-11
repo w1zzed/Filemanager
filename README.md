@@ -1,4 +1,4 @@
-# FileManagerCLI
+# FileManager
 
 Консольный менеджер файлов на Java с анализом занимаемого объёма.
 
@@ -17,5 +17,9 @@
 
 ## 🔹 Запуск
 ```bash
-./gradlew build
+./gradlew clean build
 java -jar build/libs/filemanager-1.0.jar "C:\src" "C:\dest"
+
+## 🔹 Запуск javadoc
+```bash
+./gradlew javadoc
